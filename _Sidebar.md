@@ -1,1 +1,11 @@
 [Home](https://github.com/Dreamer13sq/DmrBlenderTools/wiki)  
+
+[DmrBlender](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools)  
+- [Vertex Color Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexColorEdit)
+- [Vertex Group Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexGroupEdit)
+- [Shape Key Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ShapekeyEdit)
+
+[DmrGMVBExport](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_GmVBExport)  
+
+
+[DmrAnimate](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Animate)  
