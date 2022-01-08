@@ -1,14 +1,18 @@
 [Home](https://github.com/Dreamer13sq/DmrBlenderTools/wiki)  
 
 [DmrBlender](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools)
-- Panels + Operators
+- Panels
     - [Hot Menu](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-HotMenu)
-    - [Vertex Color Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexColorEdit)
-    - [Vertex Group Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexGroupEdit)
-    - [Shape Key Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ShapekeyEdit)
-    - [Armature Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ArmatureEdit)
+    - [Vertex Color Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexColorPanel)
+    - [Vertex Group Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexGroupPanel)
+    - [Shape Key Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ShapekeyPanel)
+    - [Armature Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ArmaturePanels)
     - [Pose Navigation](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-PoseNavigation)
 - Operators
+    - [Vertex Color Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexColorOperators)
+    - [Vertex Group Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-VertexGroupOperators)
+    - [Shape Key Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ShapeKeyOperators)
+    - [Armature Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ArmatureOperators)
     - [Pose Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-PoseOperators)
     - [misc.](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-Miscellaneous)
 
