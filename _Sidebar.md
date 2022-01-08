@@ -7,6 +7,7 @@
 - [Shape Key Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ShapekeyEdit)
 - [Armature Edit](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-ArmatureEdit)
 - [Pose Navigation](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-PoseNavigation)
+- [misc.](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-Miscellaneous)
 
 [DmrGMVBExport](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_GmVBExport)  
 
