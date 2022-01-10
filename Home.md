@@ -3,7 +3,7 @@ Welcome to the DmrBlenderTools wiki!
 ## [DmrBlender](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools)
 A collection of tools to speed up efficiency in Blender.  
 
-## [DmrVBX](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_VBX)
+## [DmrBlenderVBX](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_VBX)
 Exporter for a **.vb** and **.vbx** format to read in from Game Maker Studio 2.  
 See its partner repo [DmrVBX](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrVBX) (not ready yet).
 
