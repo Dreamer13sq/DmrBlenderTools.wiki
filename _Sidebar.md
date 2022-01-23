@@ -16,6 +16,7 @@
     - [Pose Operators](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-Operators-Pose)
     - [misc.](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools-Miscellaneous)
 
-[DmrGMVBExport](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_GmVBExport)  
+- Standalones
+    - [Split And Mirror](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Split-And-Mirror)  
+    - [Keyframe Manip](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Keyframe-Manip)  
 
-[DmrAnimate](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Animate)  
