@@ -1,0 +1,18 @@
+# Keyframe Manip
+- Operators to manipulate keyframes, such as offsetting bone keyframes to create a wave effect on a tail.
+
+## Bone Chains Panel
+![Image of Bone Chains Panel](https://github.com/Dreamer13sq/DmrBlenderTools/blob/main/images/bonechains0.png)
+- When an Armature is active, found in `Properties` > `Bone Chains`
+- Top UI list is for chains. Bottom UI list is for bones in those chains.
+- Used in **Keyframe Manip - Wave** for offsetting keyframes by their locations in the bone chain.
+    - If selected keyframes for bones are not in any bone chains, the operator will guess chains by parent-child relationships. 
+## Keyframe Manip - Wave
+> dmr.keyframe_manip_wave(channel_shift, position_shift)
+- Offsets keyframes by order of bone chain.
+	- **Channel Shift**: Number of frames to shift by chain index *(int)*
+	- **Position Shift**: Number of frames to shift by down the chain *(int)*
+1. ![Simple keyframe animation](https://github.com/Dreamer13sq/DmrBlenderTools/blob/main/images/keyframemanip-wave0.gif)
+Simple animation with identical start and end keyframes and a Cyclic modifier applied.
+2. ![After wave operator call](https://github.com/Dreamer13sq/DmrBlenderTools/blob/main/images/keyframemanip-wave1.gif)
+Animation after wave operator is called.
