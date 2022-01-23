@@ -1,5 +1,3 @@
-Welcome to the DmrBlenderTools wiki!
-
 ## [DmrBlender_Tools](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender_Tools)
 A collection of tools to speed up efficiency in Blender.  
 
