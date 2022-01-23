@@ -19,4 +19,4 @@
 - Standalones
     - [Split And Mirror](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Split-And-Mirror)  
     - [Keyframe Manip](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Keyframe-Manip)  
-
+    - [Action Marker Panel](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Action-Markers-Panel)  
