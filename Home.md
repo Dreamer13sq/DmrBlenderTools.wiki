@@ -10,7 +10,7 @@ Tools for animations and action handling.
 Addon to export vertex buffers to Game Maker Studio 2. (Separate repository)
 
 ## Standalones
-- [Split and Mirror](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/DmrBlender/Split-And-Mirror)
+- [Split and Mirror](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Split-And-Mirror)
     - Splits active mesh and adds a mirror modifier.  Selection takes into account vertices that overlap from one side to another.
 - [Keyframe Manip](https://github.com/Dreamer13sq/DmrBlenderTools/wiki/Keyframe-Manip)
     - Operators to manipulate keyframes, such as offsetting bone keyframes to create a wave effect on a tail.
