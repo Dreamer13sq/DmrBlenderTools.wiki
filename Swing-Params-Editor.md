@@ -3,16 +3,18 @@
     - PRC to XML converter by BenHall-7 can be found here: https://github.com/BenHall-7/paracobNET/releases
     - Param Labels can be found here: https://github.com/ultimate-research/param-labels
 
-*\*FAQ and Troubleshooting at bottom of page\**
+*\*Key Points and Troubleshooting at bottom of page\**
 
 # Install
 1) Download the addon from the repository (Not included in releases yet)
 2) In Blender, go to `Edit` > `Preferences` > `Add-ons`
 3) Click `Install` on the top right of the Preferences window
 4) Navigate to the `dmr_swingult.py` file. Select it and click `Install Add-on`
-5) Enable the `Smash Swing Editor` addon
-The panel can be found in the `3D View` > `SwingUlt`  
-and `Properties' > 'Scene`
+5) Enable the `Smash Swing Editor` addon  
+
+The panel can be found in the `3D View` > `SwingUlt`, and `Properties` > `Scene`
+
+---
 
 # Swing Edit Panel
 ![Panel](https://github.com/Dreamer13sq/DmrVBM-blender-to-gms2/blob/main/images/addon.png)
@@ -25,17 +27,43 @@ Load data from XML file with the `Load From XML` operator.
 
 Export to XML file with the `Serialize` operator.  
 
+---
+
 # Scripting
 Swing data can be modified using Blender's script editor.  
-All data is stored in `Scene.swing_ultimate`.
+All data is stored in `Scene.swing_ultimate`.  
+Variables take their names from XML format.  
+    * The list of collision groups at the end of the XML file is named `groups`
 
-Class information can be found on this page: 
+Class information and functions can be found on this page: [(TODO)](https://youtu.be/ynQsDFxTSU4)  
+
 Scripting example:
 
+    import bpy
+    
+    def SetHairParams():
+        scene = bpy.context.scene
+        swing_scene = scene.swing_ultimate
+        swing_data = swing_scene.GetActiveData()
+               
+        # Types are {'BONE', 'SPHERE', 'OVAL', 'ELLIPSOID', 'CAPSULE', 'PLANE', 'CONNECTION', 'GROUP'}
+        sbone = swing_data.FindStruct('BONE', "s_hair1")
+        
+        # Check if bone exists before setting values
+        if sbone != None:
+            # Set params by bone index
+            for i, param in enumerate(sbone.params):
+                param.minanglez = -10
+                param.maxanglez = 10
+                param.minangley = -10
+                param.maxnangley = 10
+                param.goalstrength = 100 / (i+1) # (100, 50, 25, 12.5, ...)
+    
+    SetHairParams()
 
 ---
 
-# FAQ and Troubleshooting  
+# Key Points and Troubleshooting  
 ### Rotation Key (Blender -> Smash)
 * X -> Y
 * Y -> X
@@ -44,11 +72,14 @@ Scripting example:
 ### Valid Armature Checklist  
 * All swing bones start with the "S_" prefix  
 * Swing bone name is a valid string as defined in ParamLabels.csv found here: https://github.com/ultimate-research/param-labels  
-* ALL swing bone chains end with a bone that has a "__null" suffix
+* ALL swing bone chains end with a bone that has a "_null" suffix
+    * Ex: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
 
 ### Troubleshooting
+* "My ovals are gone!"
+    * Oval editing is not currently supported. (I need an example of a character with oval shapes in their swing.prc)
+* "Game freezes when loading battle"  
+    * A swing bone chain is missing a "_null" bone, or
+    * A swing bone entry has more param entries than number of bones in chain
 * "Battle loads but no swing bones physics are working"  
     * There is an invalid string in your exported file. Use the `Validate` operator to validate strings  
-* "Game freezes when loading battle"  
-    * A swing bone chain is missing a "__null" bone or
-    * A swing bone entry has more param entries than number of bones in chain
