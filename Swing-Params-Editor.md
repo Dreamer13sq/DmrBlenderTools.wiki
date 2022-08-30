@@ -73,7 +73,9 @@ Scripting example:
 * All swing bones start with the "S_" prefix  
 * Swing bone name is a valid string as defined in ParamLabels.csv found here: https://github.com/ultimate-research/param-labels  
 * ALL swing bone chains end with a bone that has a "_null" suffix
-    * Ex: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
+    * Valid Chain: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
+    * Invalid (No Null): "S_Hair1" -> "S_Hair2" -> "S_Hair3"
+    * Invalid (Labels not in ParamLabels.csv): "S_HairA" -> "S_HairB" -> "S_HairC"
 
 ### Troubleshooting
 * "My ovals are gone!"
