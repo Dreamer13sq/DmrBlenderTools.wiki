@@ -1,5 +1,5 @@
 # Swing Params Editor
-### An interface to open and edit swing xml files for Smush modding.
+### An interface to open and edit swing xml files for Smush modding. Written for Blender 3.0
 - PRC to XML converter by BenHall-7 can be found here: https://github.com/BenHall-7/paracobNET/releases
 - Param Labels can be found here: https://github.com/ultimate-research/param-labels/blob/master/ParamLabels.csv
 
