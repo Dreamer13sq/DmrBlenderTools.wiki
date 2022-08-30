@@ -1,12 +1,12 @@
 # Swing Params Editor
-- An interface to open and edit swing xml files for Smush modding.
-    - PRC to XML converter by BenHall-7 can be found here: https://github.com/BenHall-7/paracobNET/releases
-    - Param Labels can be found here: https://github.com/ultimate-research/param-labels
+### An interface to open and edit swing xml files for Smush modding.
+- PRC to XML converter by BenHall-7 can be found here: https://github.com/BenHall-7/paracobNET/releases
+- Param Labels can be found here: https://github.com/ultimate-research/param-labels/blob/master/ParamLabels.csv
 
 *\*Key Points and Troubleshooting at bottom of page\**
 
 # Install
-1) Download the addon from the repository (Not included in releases yet)
+1) [Download the addon from the repository.](https://github.com/Dreamer13sq/DmrBlenderTools/blob/main/DmrBlender_Ult/dmr_swingult.py) Click `Raw` > Right Click Page > Save Page As 
 2) In Blender, go to `Edit` > `Preferences` > `Add-ons`
 3) Click `Install` on the top right of the Preferences window
 4) Navigate to the `dmr_swingult.py` file. Select it and click `Install Add-on`
@@ -17,7 +17,7 @@ The panel can be found in the `3D View` > `SwingUlt`, and `Properties` > `Scene`
 ---
 
 # Swing Edit Panel
-![Panel](https://github.com/Dreamer13sq/DmrVBM-blender-to-gms2/blob/main/images/addon.png)
+![Panel](https://github.com/Dreamer13sq/DmrBlenderTools/blob/main/images/swingult_panel.png)
 
 Use the "Swing Scene" panel to change active swing data or add new.  
 
@@ -71,13 +71,16 @@ Scripting example:
 
 ### Valid Armature Checklist  
 * All swing bones start with the "S_" prefix  
-* Swing bone name is a valid string as defined in ParamLabels.csv found here: https://github.com/ultimate-research/param-labels  
+* Swing bone name is a valid string as defined in ParamLabels.csv (See top of page): 
 * ALL swing bone chains end with a bone that has a "_null" suffix
     * Valid Chain: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
     * Invalid (No Null): "S_Hair1" -> "S_Hair2" -> "S_Hair3"
     * Invalid (Labels not in ParamLabels.csv): "S_HairA" -> "S_HairB" -> "S_HairC"
 
 ### Troubleshooting
+* "There aren't enough labels for the bone chain I want" (Ex: "s_bust1l" exists, but no "s_bust2l", "s_bust3l", so on...)
+    * Consider changing to a different label set that has more indices, like "s_vest" or "s_belt".
+    * Be sure to update your armature's bone names to match
 * "My ovals are gone!"
     * Oval editing is not currently supported. (I need an example of a character with oval shapes in their swing.prc)
 * "Game freezes when loading battle"  
