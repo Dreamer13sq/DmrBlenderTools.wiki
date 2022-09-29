@@ -76,6 +76,7 @@ Scripting example:
     * Valid Chain: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
     * Invalid (No Null): "S_Hair1" -> "S_Hair2" -> "S_Hair3"
     * Invalid (Labels not in ParamLabels.csv): "S_HairA" -> "S_HairB" -> "S_HairC"
+* Roots of swing bones are parented to vanilla bones (not Exo bones)
 
 ### Troubleshooting
 * "There aren't enough labels for the bone chain I want" (Ex: "s_bust1l" exists, but no "s_bust2l", "s_bust3l", so on...)
@@ -88,3 +89,5 @@ Scripting example:
     * A swing bone entry has more param entries than number of bones in chain
 * "Battle loads but no swing bones physics are working"  
     * There is an invalid string in your exported file. Use the `Validate` operator to validate strings  
+* "Vertices attached to swing bones stick to base of model!"
+    * Swing bone roots cannot be parented to Exo bones. That is, all swing bone roots must be parented to a vanilla bone.
