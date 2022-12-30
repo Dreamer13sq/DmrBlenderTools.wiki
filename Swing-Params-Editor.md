@@ -79,6 +79,9 @@ Scripting example:
 * Roots of swing bones are parented to vanilla bones (not Exo bones)
 
 ### Troubleshooting
+* "colonells"? "colonellm"? What do they correspond to?
+    * colonells -> claviclel
+    * colonellm -> clavicler
 * "There aren't enough labels for the bone chain I want" (Ex: "s_bust1l" exists, but no "s_bust2l", "s_bust3l", so on...)
     * Consider changing to a different label set that has more indices, like "s_vest" or "s_belt".
     * Be sure to update your armature's bone names to match
