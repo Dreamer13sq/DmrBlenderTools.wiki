@@ -92,5 +92,6 @@ Scripting example:
     * A swing bone entry has more param entries than number of bones in chain
 * "Battle loads but no swing bones physics are working"  
     * There is an invalid string in your exported file. Use the `Validate` operator to validate strings  
+    * If you're using one of the server file transfer methods (ex: sys-ftp), sometimes the game needs to be restarted to see changes.
 * "Vertices attached to swing bones stick to base of model!"
     * Swing bone roots cannot be parented to Exo bones. That is, all swing bone roots must be parented to a vanilla bone.
