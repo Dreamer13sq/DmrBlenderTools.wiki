@@ -72,11 +72,13 @@ Scripting example:
 ### Valid Armature Checklist  
 * All swing bones start with the "S_" prefix  
 * Swing bone name is a valid string as defined in ParamLabels.csv (See top of page): 
-* ALL swing bone chains end with a bone that has a "_null" suffix
+* ALL swing bone chains end with a bone that has a "_null" suffix, and are not reused.
     * Valid Chain: "S_Hair1" -> "S_Hair2" -> "S_Hair3" -> "S_Hair4_null"
     * Invalid (No Null): "S_Hair1" -> "S_Hair2" -> "S_Hair3"
     * Invalid (Labels not in ParamLabels.csv): "S_HairA" -> "S_HairB" -> "S_HairC"
-* Roots of swing bones are parented to vanilla bones (not Exo bones)
+    * Invalid (Same chain used twice): "S_HairL1" -> "S_HairL2_null" and "S_HairL3" -> "S_HairL4_null"
+* ~~Roots of swing bones are parented to vanilla bones (not Exo bones)~~
+* All bones in skeleton have unique case-insensitive names.
 
 ### Troubleshooting
 * "colonells"? "colonellm"? What do they correspond to?
@@ -94,4 +96,10 @@ Scripting example:
     * There is an invalid string in your exported file. Use the `Validate` operator to validate strings  
     * If you're using one of the server file transfer methods (ex: sys-ftp), sometimes the game needs to be restarted to see changes.
 * "Vertices attached to swing bones stick to base of model!"
-    * Swing bone roots cannot be parented to Exo bones. That is, all swing bone roots must be parented to a vanilla bone.
+    * ~~Swing bone roots cannot be parented to Exo bones. That is, all swing bone roots must be parented to a vanilla bone.~~ (Further testing shows that this is not the case)
+* "My bones aren't following my model. They teleport to location on some moves, though."
+    * Check that your swing bones do not share the same case-insensitive name.
+        * For example, having two bones named "S_hairbl1" and "S_HairBL1" will cause this error.
+        * Null bones must also have unique indices, meaning having "S_hairbl2_null" on one chain and "S_hairbl2" somewhere else will cause this error.
+    * Check that you do not use the same bone chain in multiple places.
+        * For example, using "S_HairBL1", "S_HairBL2_null" in one spot and "S_HairBL3", "S_HairBL4_null" in another will cause this error.
