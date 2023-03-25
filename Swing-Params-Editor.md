@@ -95,6 +95,7 @@ Scripting example:
 * "Battle loads but no swing bones physics are working"  
     * There is an invalid string in your exported file. Use the `Validate` operator to validate strings  
     * If you're using one of the server file transfer methods (ex: sys-ftp), sometimes the game needs to be restarted to see changes.
+    * If some bones get "stuck", try deleting connections for that bone. Some work better without connections present.
 * "Vertices attached to swing bones stick to base of model!"
     * ~~Swing bone roots cannot be parented to Exo bones. That is, all swing bone roots must be parented to a vanilla bone.~~ (Further testing shows that this is not the case)
 * "My bones aren't following my model. They teleport to location on some moves, though."
